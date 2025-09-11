@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # RolMultijugador
 
@@ -20,3 +21,6 @@ Proyecto de rol multijugador local para Android Studio (Kotlin + AndroidX).
 - Añadir más objetos en `items.json`.
 - Añadir más monstruos en `bestiary.json`.
 - Implementar combate completo y reglas personalizadas.
+=======
+# juego001
+>>>>>>> 8445e97b4d2c2bda8c0cf71971ae0fe974f0f40a
