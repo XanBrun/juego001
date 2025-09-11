@@ -1,0 +1,542 @@
+[
+    {
+        "id": 1,
+        "name": "Item 1",
+        "category": "Category 1",
+        "power": 2
+    },
+    {
+        "id": 2,
+        "name": "Item 2",
+        "category": "Category 2",
+        "power": 4
+    },
+    {
+        "id": 3,
+        "name": "Item 3",
+        "category": "Category 3",
+        "power": 6
+    },
+    {
+        "id": 4,
+        "name": "Item 4",
+        "category": "Category 4",
+        "power": 8
+    },
+    {
+        "id": 5,
+        "name": "Item 5",
+        "category": "Category 0",
+        "power": 10
+    },
+    {
+        "id": 6,
+        "name": "Item 6",
+        "category": "Category 1",
+        "power": 12
+    },
+    {
+        "id": 7,
+        "name": "Item 7",
+        "category": "Category 2",
+        "power": 14
+    },
+    {
+        "id": 8,
+        "name": "Item 8",
+        "category": "Category 3",
+        "power": 16
+    },
+    {
+        "id": 9,
+        "name": "Item 9",
+        "category": "Category 4",
+        "power": 18
+    },
+    {
+        "id": 10,
+        "name": "Item 10",
+        "category": "Category 0",
+        "power": 20
+    },
+    {
+        "id": 11,
+        "name": "Item 11",
+        "category": "Category 1",
+        "power": 22
+    },
+    {
+        "id": 12,
+        "name": "Item 12",
+        "category": "Category 2",
+        "power": 24
+    },
+    {
+        "id": 13,
+        "name": "Item 13",
+        "category": "Category 3",
+        "power": 26
+    },
+    {
+        "id": 14,
+        "name": "Item 14",
+        "category": "Category 4",
+        "power": 28
+    },
+    {
+        "id": 15,
+        "name": "Item 15",
+        "category": "Category 0",
+        "power": 30
+    },
+    {
+        "id": 16,
+        "name": "Item 16",
+        "category": "Category 1",
+        "power": 32
+    },
+    {
+        "id": 17,
+        "name": "Item 17",
+        "category": "Category 2",
+        "power": 34
+    },
+    {
+        "id": 18,
+        "name": "Item 18",
+        "category": "Category 3",
+        "power": 36
+    },
+    {
+        "id": 19,
+        "name": "Item 19",
+        "category": "Category 4",
+        "power": 38
+    },
+    {
+        "id": 20,
+        "name": "Item 20",
+        "category": "Category 0",
+        "power": 40
+    },
+    {
+        "id": 21,
+        "name": "Item 21",
+        "category": "Category 1",
+        "power": 42
+    },
+    {
+        "id": 22,
+        "name": "Item 22",
+        "category": "Category 2",
+        "power": 44
+    },
+    {
+        "id": 23,
+        "name": "Item 23",
+        "category": "Category 3",
+        "power": 46
+    },
+    {
+        "id": 24,
+        "name": "Item 24",
+        "category": "Category 4",
+        "power": 48
+    },
+    {
+        "id": 25,
+        "name": "Item 25",
+        "category": "Category 0",
+        "power": 50
+    },
+    {
+        "id": 26,
+        "name": "Item 26",
+        "category": "Category 1",
+        "power": 52
+    },
+    {
+        "id": 27,
+        "name": "Item 27",
+        "category": "Category 2",
+        "power": 54
+    },
+    {
+        "id": 28,
+        "name": "Item 28",
+        "category": "Category 3",
+        "power": 56
+    },
+    {
+        "id": 29,
+        "name": "Item 29",
+        "category": "Category 4",
+        "power": 58
+    },
+    {
+        "id": 30,
+        "name": "Item 30",
+        "category": "Category 0",
+        "power": 60
+    },
+    {
+        "id": 31,
+        "name": "Item 31",
+        "category": "Category 1",
+        "power": 62
+    },
+    {
+        "id": 32,
+        "name": "Item 32",
+        "category": "Category 2",
+        "power": 64
+    },
+    {
+        "id": 33,
+        "name": "Item 33",
+        "category": "Category 3",
+        "power": 66
+    },
+    {
+        "id": 34,
+        "name": "Item 34",
+        "category": "Category 4",
+        "power": 68
+    },
+    {
+        "id": 35,
+        "name": "Item 35",
+        "category": "Category 0",
+        "power": 70
+    },
+    {
+        "id": 36,
+        "name": "Item 36",
+        "category": "Category 1",
+        "power": 72
+    },
+    {
+        "id": 37,
+        "name": "Item 37",
+        "category": "Category 2",
+        "power": 74
+    },
+    {
+        "id": 38,
+        "name": "Item 38",
+        "category": "Category 3",
+        "power": 76
+    },
+    {
+        "id": 39,
+        "name": "Item 39",
+        "category": "Category 4",
+        "power": 78
+    },
+    {
+        "id": 40,
+        "name": "Item 40",
+        "category": "Category 0",
+        "power": 80
+    },
+    {
+        "id": 41,
+        "name": "Item 41",
+        "category": "Category 1",
+        "power": 82
+    },
+    {
+        "id": 42,
+        "name": "Item 42",
+        "category": "Category 2",
+        "power": 84
+    },
+    {
+        "id": 43,
+        "name": "Item 43",
+        "category": "Category 3",
+        "power": 86
+    },
+    {
+        "id": 44,
+        "name": "Item 44",
+        "category": "Category 4",
+        "power": 88
+    },
+    {
+        "id": 45,
+        "name": "Item 45",
+        "category": "Category 0",
+        "power": 90
+    },
+    {
+        "id": 46,
+        "name": "Item 46",
+        "category": "Category 1",
+        "power": 92
+    },
+    {
+        "id": 47,
+        "name": "Item 47",
+        "category": "Category 2",
+        "power": 94
+    },
+    {
+        "id": 48,
+        "name": "Item 48",
+        "category": "Category 3",
+        "power": 96
+    },
+    {
+        "id": 49,
+        "name": "Item 49",
+        "category": "Category 4",
+        "power": 98
+    },
+    {
+        "id": 50,
+        "name": "Item 50",
+        "category": "Category 0",
+        "power": 100
+    },
+    {
+        "id": 51,
+        "name": "Item 51",
+        "category": "Category 1",
+        "power": 102
+    },
+    {
+        "id": 52,
+        "name": "Item 52",
+        "category": "Category 2",
+        "power": 104
+    },
+    {
+        "id": 53,
+        "name": "Item 53",
+        "category": "Category 3",
+        "power": 106
+    },
+    {
+        "id": 54,
+        "name": "Item 54",
+        "category": "Category 4",
+        "power": 108
+    },
+    {
+        "id": 55,
+        "name": "Item 55",
+        "category": "Category 0",
+        "power": 110
+    },
+    {
+        "id": 56,
+        "name": "Item 56",
+        "category": "Category 1",
+        "power": 112
+    },
+    {
+        "id": 57,
+        "name": "Item 57",
+        "category": "Category 2",
+        "power": 114
+    },
+    {
+        "id": 58,
+        "name": "Item 58",
+        "category": "Category 3",
+        "power": 116
+    },
+    {
+        "id": 59,
+        "name": "Item 59",
+        "category": "Category 4",
+        "power": 118
+    },
+    {
+        "id": 60,
+        "name": "Item 60",
+        "category": "Category 0",
+        "power": 120
+    },
+    {
+        "id": 61,
+        "name": "Item 61",
+        "category": "Category 1",
+        "power": 122
+    },
+    {
+        "id": 62,
+        "name": "Item 62",
+        "category": "Category 2",
+        "power": 124
+    },
+    {
+        "id": 63,
+        "name": "Item 63",
+        "category": "Category 3",
+        "power": 126
+    },
+    {
+        "id": 64,
+        "name": "Item 64",
+        "category": "Category 4",
+        "power": 128
+    },
+    {
+        "id": 65,
+        "name": "Item 65",
+        "category": "Category 0",
+        "power": 130
+    },
+    {
+        "id": 66,
+        "name": "Item 66",
+        "category": "Category 1",
+        "power": 132
+    },
+    {
+        "id": 67,
+        "name": "Item 67",
+        "category": "Category 2",
+        "power": 134
+    },
+    {
+        "id": 68,
+        "name": "Item 68",
+        "category": "Category 3",
+        "power": 136
+    },
+    {
+        "id": 69,
+        "name": "Item 69",
+        "category": "Category 4",
+        "power": 138
+    },
+    {
+        "id": 70,
+        "name": "Item 70",
+        "category": "Category 0",
+        "power": 140
+    },
+    {
+        "id": 71,
+        "name": "Item 71",
+        "category": "Category 1",
+        "power": 142
+    },
+    {
+        "id": 72,
+        "name": "Item 72",
+        "category": "Category 2",
+        "power": 144
+    },
+    {
+        "id": 73,
+        "name": "Item 73",
+        "category": "Category 3",
+        "power": 146
+    },
+    {
+        "id": 74,
+        "name": "Item 74",
+        "category": "Category 4",
+        "power": 148
+    },
+    {
+        "id": 75,
+        "name": "Item 75",
+        "category": "Category 0",
+        "power": 150
+    },
+    {
+        "id": 76,
+        "name": "Item 76",
+        "category": "Category 1",
+        "power": 152
+    },
+    {
+        "id": 77,
+        "name": "Item 77",
+        "category": "Category 2",
+        "power": 154
+    },
+    {
+        "id": 78,
+        "name": "Item 78",
+        "category": "Category 3",
+        "power": 156
+    },
+    {
+        "id": 79,
+        "name": "Item 79",
+        "category": "Category 4",
+        "power": 158
+    },
+    {
+        "id": 80,
+        "name": "Item 80",
+        "category": "Category 0",
+        "power": 160
+    },
+    {
+        "id": 81,
+        "name": "Item 81",
+        "category": "Category 1",
+        "power": 162
+    },
+    {
+        "id": 82,
+        "name": "Item 82",
+        "category": "Category 2",
+        "power": 164
+    },
+    {
+        "id": 83,
+        "name": "Item 83",
+        "category": "Category 3",
+        "power": 166
+    },
+    {
+        "id": 84,
+        "name": "Item 84",
+        "category": "Category 4",
+        "power": 168
+    },
+    {
+        "id": 85,
+        "name": "Item 85",
+        "category": "Category 0",
+        "power": 170
+    },
+    {
+        "id": 86,
+        "name": "Item 86",
+        "category": "Category 1",
+        "power": 172
+    },
+    {
+        "id": 87,
+        "name": "Item 87",
+        "category": "Category 2",
+        "power": 174
+    },
+    {
+        "id": 88,
+        "name": "Item 88",
+        "category": "Category 3",
+        "power": 176
+    },
+    {
+        "id": 89,
+        "name": "Item 89",
+        "category": "Category 4",
+        "power": 178
+    },
+    {
+        "id": 90,
+        "name": "Item 90",
+        "category": "Category 0",
+        "power": 180
+    }
+]
